@@ -28,7 +28,7 @@ git log --graph --color --decorate --oneline --all
 ```
 
 ## Amplie seu conhecimento
-- [Git Submodules para Leigos](/Git-Submodule-para-Leigos)
+- [Git Submodules para Leigos](./Git-Submodule-para-Leigos)
 
 ## Referências
 - https://try.github.io/
