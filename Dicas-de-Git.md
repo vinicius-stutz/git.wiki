@@ -1,4 +1,3 @@
-# Dicas de Git
 GIT (version control) tips and tricks.
 
 ## Comandos Básicos do Git
