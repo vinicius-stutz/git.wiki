@@ -1,4 +1,3 @@
-# Git Submodule para Leigos
 Aqui estão os passos básicos para adicionar e usar submódulos do Git
 
 ## Adicionar um submódulo
