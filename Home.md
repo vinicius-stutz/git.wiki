@@ -129,6 +129,9 @@ git merge
 
 OBS: A ação recomendada, a ideal, é realizar o _merge_ por meio de uma solicitação de _pull request_, dentro da ferramenta de versionamento.
 
+### Arquivos remotos com nomes muito grandes
+`git config --system core.longpaths true`
+
 ## Revisão
 Vamos revisar, com exemplos, os principais comandos do git:
 ```
