@@ -4,7 +4,7 @@ Aqui estão os passos básicos para adicionar e usar submódulos do Git
 Entre na pasta do seu repositório Git principal e execute o comando `git submodule add <repository-url> <directory>`. O repositório-url é a URL do repositório Git externo que você deseja adicionar como submódulo e o diretório é o nome da pasta onde o submódulo será clonado no seu repositório principal.
 Depois de executar o comando, o Git adicionará uma entrada para o submódulo no arquivo ".gitmodules" do seu repositório principal.
 
-##Clonar o repositório principal
+## Clonar o repositório principal
 Quando você clona o repositório principal, o submódulo não será clonado automaticamente. Você precisa executar o comando `git submodule update --init --recursive` para baixar o submódulo.
 
 ## Atualizar um submódulo
