@@ -1,7 +1,5 @@
 Diagrama do fluxo de ramificação Gitflow com branches `main`, `release`, `develop`, `feature`, `housekeeping`, `bugfix` e `hotfix`.
 
-> **Nota:** Este diagrama usa a sintaxe `gitGraph` do Mermaid e é melhor visualizado em ferramentas compatíveis (ex.: Obsidian, GitLab, VS Code com extensão Mermaid). Nem sempre o GitHub renderiza `gitGraph` em wikis, por isso o artigo [Gitflow](./Gitflow) usa um diagrama alternativo em ASCII.
-
 ```mermaid
 gitGraph
     commit id: "Cria a main" tag: "v1.0.0"
@@ -57,3 +55,7 @@ gitGraph
     checkout main
     merge release id: "Corte p/ main (hotfix)" tag: "v1.1.2 (pós-GMUD)"
 ```
+
+> [!NOTE]
+> 
+> Este diagrama usa a sintaxe `gitGraph` do Mermaid e é melhor visualizado em ferramentas compatíveis (ex.: Obsidian, GitLab, VS Code com extensão Mermaid). Nem sempre o GitHub renderiza `gitGraph` em wikis, por isso o artigo [Gitflow](./Gitflow) usa um diagrama alternativo em ASCII.
