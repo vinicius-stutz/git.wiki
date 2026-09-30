@@ -112,7 +112,8 @@ node_modules/
 .DS_Store
 dist/
 ```
-
+> [!NOTE]
+> 
 > Gere um `.gitignore` adequado para sua linguagem em: [gitignore.io](https://www.toptal.com/developers/gitignore)
 
 Exemplo: https://www.toptal.com/developers/gitignore/api/csharp.
