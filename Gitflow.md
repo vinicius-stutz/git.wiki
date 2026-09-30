@@ -35,9 +35,9 @@ bugfix                            bugfix/xxx                                    
 hotfix                                                                      hotfix/xxx
 ```
 
-> **Diagrama interativo**
+> [!NOTE]
 > 
-> Para uma visualização do fluxo em formato Mermaid `gitGraph` (compatível com Obsidian e GitLab etc), consulte o [diagrama](./Diagrama-Mermaid-do-Gitflow).
+> **Diagrama interativo**: Para uma visualização do fluxo em formato Mermaid `gitGraph` (compatível com Obsidian e GitLab etc), consulte o [diagrama](./Diagrama-Mermaid-do-Gitflow).
 
 ---
 
