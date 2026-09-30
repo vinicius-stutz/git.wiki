@@ -1,7 +1,5 @@
 O **Gitflow** é uma estratégia de ramificação (branching strategy) para o Git que define um modelo rígido e estruturado de branches para o ciclo de vida de um projeto. Ele é especialmente útil em projetos com releases agendadas e equipes colaborando simultaneamente.
 
----
-
 ## Branches Principais
 
 | Branch | Propósito |
@@ -19,8 +17,6 @@ O **Gitflow** é uma estratégia de ramificação (branching strategy) para o Gi
 | Bugfix | `bugfix/` | `release` | `release` + `develop` |
 | Housekeeping | `housekeeping/` | `release` | `release` + `develop` |
 
----
-
 ## Diagrama do Fluxo
 
 ```
@@ -37,9 +33,7 @@ hotfix                                                                      hotf
 
 > [!NOTE]
 > 
-> **Diagrama interativo**: Para uma visualização do fluxo em formato Mermaid `gitGraph` (compatível com Obsidian e GitLab etc), consulte o [diagrama](./Diagrama-Mermaid-do-Gitflow).
-
----
+> **Diagrama interativo**: Para uma visualização do fluxo em formato Mermaid `gitGraph` (compatível com Obsidian e GitLab etc), consulte o [diagrama](./Gitflow-‐-Diagrama-Mermaid).
 
 ## Fluxo Passo a Passo
 
@@ -108,8 +102,6 @@ git merge --no-ff hotfix/correcao-critica
 git branch -d hotfix/correcao-critica
 ```
 
----
-
 ## Sequência de Tags de Versão
 
 O Gitflow segue o padrão de versionamento semântico (**SemVer**): `MAJOR.MINOR.PATCH`
@@ -119,8 +111,6 @@ O Gitflow segue o padrão de versionamento semântico (**SemVer**): `MAJOR.MINOR
 | Feature nova | `feature/login` | `v1.0.0` → `v1.1.0` |
 | Bugfix | `bugfix/erro-login` | `v1.1.0` → `v1.1.1` |
 | Hotfix em produção | `hotfix/crash-critico` | `v1.1.1` → `v1.1.2` |
-
----
 
 ## Referências
 - [Git Flow Cheatsheet (PT-BR)](https://danielkummer.github.io/git-flow-cheatsheet/index.pt_BR.html)
