@@ -1,5 +1,3 @@
-# 📦 Git Submodules
-
 Submódulos permitem que você incorpore um repositório Git dentro de outro, mantendo os dois repositórios completamente independentes. São úteis para gerenciar dependências externas ou bibliotecas compartilhadas entre projetos.
 
 ## Adicionar um Submódulo
